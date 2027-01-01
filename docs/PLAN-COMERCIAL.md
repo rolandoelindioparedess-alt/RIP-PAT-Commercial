@@ -1,23 +1,34 @@
-# Plan comercial inicial
+# Ruta comercial inicial
 
-## Oferta
+## Propuesta de venta
 
-1. **Paquete de evaluación:** demo limitada y revisión técnica bajo NDA.
-2. **Licencia de integración:** uso interno por una organización.
-3. **Licencia de distribución:** integración y distribución bajo límites contractuales.
-4. **Servicios:** adaptación, soporte, auditoría y capacitación.
-5. **Licencia gubernamental:** proyecto institucional con requisitos de seguridad y adquisición.
+Empezar con conversaciones de descubrimiento y una prueba pequeña, no con una licencia amplia o una promesa de producto terminado:
 
-## Evidencia que conviene agregar antes de vender
+1. Identificar un problema real del cliente.
+2. Elegir un solo componente y acordar qué se evaluará.
+3. Mostrar solo material que pueda compartirse de forma segura.
+4. Definir criterios de éxito medibles antes del piloto.
+5. Cotizar el trabajo, soporte y derechos por separado.
+6. Negociar licencia únicamente para los materiales listados en el contrato.
 
-- Certificado o ficha oficial de registro INDAUTOR.
-- Originales técnicos con fecha y hash.
-- Acuses IMPI válidos.
-- Prueba de ejecución de un MVP.
-- Arquitectura y responsabilidades claras.
-- NDA y modelo de contrato revisado por abogado.
-- Inventario de activos con propietario y alcance.
+## Primeros clientes potenciales
 
-## Posicionamiento seguro
+- Gimnasios, entrenadores y promotores deportivos interesados en herramientas de análisis.
+- Consultores y despachos que necesiten organizar expedientes de propiedad intelectual.
+- Equipos de innovación que quieran evaluar una metodología de simulación o entrenamiento.
 
-Presentar el sistema como una tecnología demostrable y un portafolio protegido, no como conciencia comprobada ni como patente concedida.
+Los contactos son prospectos, no clientes ni alianzas existentes. Para instituciones públicas se necesita revisar requisitos de contratación, privacidad, seguridad y adquisición antes de ofrecer un piloto.
+
+## Preparación necesaria
+
+- Repositorio privado con historial y control de acceso.
+- Inventario de materiales, versiones, autores y dependencias.
+- MVP reproducible con instalación y pruebas.
+- Demo que no muestre datos personales o secretos.
+- Ejemplos concretos, métricas y limitaciones conocidas.
+- Comprobantes oficiales de registros citados.
+- Acuerdo de confidencialidad y contrato revisados por abogado.
+
+## Posicionamiento honesto
+
+Describir cada elemento según su madurez: idea, especificación, prototipo, MVP probado o producto disponible. No afirmar conciencia demostrada, auditoría de seguridad independiente, patente concedida, integración activa o resultados comerciales sin evidencia verificable.

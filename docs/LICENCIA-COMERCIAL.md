@@ -1,25 +1,32 @@
-# Licencia comercial — requisitos
+# Marco de licenciamiento comercial
 
-La disponibilidad de una licencia no constituye autorización automática de uso.
+Este documento describe un proceso de negociación; **no es una licencia, oferta vinculante ni opinión legal**. No se concede ningún derecho por leer, descargar o enlazar este repositorio.
 
-## Información de licencia
+## Modalidades que pueden negociarse
 
-- Titular: Rolando Leonel Paredes Ramírez.
-- Activos: conceptos, código, documentación y elementos del ecosistema RIP-PAT.
-- Modalidades: interna, integración, distribución, servicio gestionado o desarrollo a medida.
-- Vigencia: por definir en contrato.
-- Territorio: por definir en contrato.
-- Regalías: por definir.
+- Evaluación o prueba de concepto limitada.
+- Uso interno por una organización.
+- Integración en un producto o servicio.
+- Distribución o sublicenciamiento autorizado.
+- Desarrollo a medida, soporte o capacitación.
 
-## Requisitos mínimos
+La disponibilidad depende de que el material esté identificado, sea demostrable y pueda licenciarse. No se promete acceso a código o prototipos que todavía no estén preparados.
 
-1. Identificación completa del licenciatario.
-2. Descripción técnica y comercial del proyecto.
-3. Alcance exacto de derechos.
-4. Confidencialidad y controles de seguridad.
-5. Protección y atribución.
-6. Auditoría y vigencia.
-7. Responsabilidad, indemnización y terminación.
-8. Firma bilateral.
+## El contrato debe definir
 
-No se autoriza redistribución, modificación, ingeniería inversa, reetiquetado, sublicencia o uso comercial sin contrato escrito.
+- Partes, materiales y versión exacta.
+- Derechos concedidos y usos excluidos.
+- Territorio, plazo, exclusividad y sublicencias.
+- Precio, calendario de pago y regalías, si las hay.
+- Entregables, soporte y criterios de aceptación.
+- Confidencialidad, datos y medidas de seguridad.
+- Atribución, propiedad de mejoras y terminación.
+- Garantías, responsabilidades y ley aplicable.
+
+El porcentaje de regalías, la titularidad de cada elemento y cualquier restricción se acuerdan expresamente por contrato. No se presuponen condiciones económicas predeterminadas.
+
+## Verificación antes de contratar
+
+Las partes deben revisar la autoría, los registros, el código y cualquier dependencia de terceros correspondiente al activo concreto. Las marcas internas, descripciones conceptuales o números de expediente no sustituyen un título oficial. Los registros ante autoridades deben cotejarse con certificados y acuses originales.
+
+La revisión legal debe realizarla un profesional competente en las jurisdicciones y usos pertinentes.
